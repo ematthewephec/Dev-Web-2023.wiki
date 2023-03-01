@@ -61,5 +61,5 @@ _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
  
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2023/wiki/Backlog)
+# [Backlog](https://github.com/ematthewephec/Dev-Web-2023/wiki/Backlog)
 
