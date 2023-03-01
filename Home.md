@@ -1,13 +1,13 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe 13 - Projet Abonnement Magazine
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 [Gabrielle Cruz] | [GabrielleCruz99Official] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+[Matthew Everard] | [ematthewephec] | [Lien US] | [Lien US] 
+[François Temmerman] | [pseudo] | [Lien US] | [Lien US] 
+[Aurelle Awountsa] | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
@@ -22,12 +22,12 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://github.com/ematthewephec/Dev-Web-2023)
 
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
+* [Gestionnaire de tâches](https://trello.com/b/hOqhi06A/gestion-vente-magazine)
 * [Gestionnaire de temps](https://url_to_fill)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
