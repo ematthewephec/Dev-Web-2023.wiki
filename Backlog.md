@@ -1,12 +1,9 @@
 # Liste des utilisateurs
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
-]_
-* Administrateur : [Explication du métier]
-
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
-
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Administrateur : un super-user de ce projet, quelqu'un qui gère toutes les clients et membre du site, leurs permissions et droits d'accès, et les abonnements et les commandes dans le site.
+* Visiteur : un client possible du site, il n'a que le droit de voir les offres et les produits sur le site l’informateur.
+* Client : un utilisateur du site qui a décidé à engager aux services et a inscrit sur le site. Il a droit d'un profil et des capacités de modifier ou supprimer ce profil, et il peut voir les offres dans le magasin afin de choisir et enregistrer pour un abonnement. 
+* Membre : un client qui a pris un abonnement, et utilise les services disponibles pour lui. Il a droit de modifier ou supprimer son abonnement, ou bien enregistrer pour plusieurs offres.
 
 # User Stories
 
