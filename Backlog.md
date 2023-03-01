@@ -16,35 +16,30 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 1. [En tant que client ou membre, j'aimerais avoir accès à une page de vente afin de consulter le catalogue des articles en vente.
 ](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
-2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
 
-En tant que client ou membre, j'aimerais avoir accès à une page de vente afin de consulter le catalogue des articles en vente.
+2. En tant que client ou membre, j’aimerais avoir accès à une page « panier » afin de procéder à l’achat d’un abonnement du magazine.
 
-En tant que client ou membre, j’aimerais avoir accès à une page « panier » afin de procéder à l’achat d’un abonnement du magazine.
+3. En tant que client ou membre j’aimerais recevoir une facture afin de payer ma commande d’abonnement au mensuel.
 
-En tant que client ou membre j’aimerais recevoir une facture afin de payer ma commande d’abonnement au mensuel.
+4. En tant que client ou membre, j’aimerais accéder à une page de connexion afin de pouvoir acheter un abonnement au mensuel.
 
-En tant que client ou membre, j’aimerais accéder à une page de connexion afin de pouvoir acheter un abonnement au mensuel.
+5. En tant que client ou membre, j'aimerais pouvoir choisir mon adresse dans la page de commande afin de confirmer le lieu de livraison de la commande.
 
-En tant que client ou membre, j'aimerais pouvoir choisir mon adresse dans la page de commande afin de confirmer le lieu de livraison de la commande.
+6. En tant que client ou membre, j’aimerais avoir accès à une page « profil » reprenant mes infos personnelles afin de visualiser mon adresse de livraison, mon adresse mail etc.
 
-En tant que client ou membre, j’aimerais avoir accès à une page « profil » reprenant mes infos personnelles afin de visualiser mon adresse de livraison, mon adresse mail etc.
+7. En tant qu’utilisateur, j’aimerais pouvoir remplir un formulaire d’inscription afin de me créer un profil utilisateur.
 
-En tant qu’utilisateur, j’aimerais pouvoir remplir un formulaire d’inscription afin de me créer un profil utilisateur.
+8. En tant que client ou membre, j’aimerais pouvoir remplir le formulaire de connexion avec mon identifiant et mon mot de passe afin de me connecter à mon profil.
 
-En tant que client ou membre, j’aimerais pouvoir remplir le formulaire de connexion avec mon identifiant et mon mot de passe afin de me connecter à mon profil.
+9. En tant que client ou membre, j’aimerais avoir un bouton afin de me permettre de modifier le formulaire reprenant mes informations personnelles telles que mon adresse, mon numéro de téléphone, etc.
 
-En tant que client ou membre, j’aimerais avoir un bouton afin de me permettre de modifier le formulaire reprenant mes informations personnelles telles que mon adresse, mon numéro de téléphone, etc.
+10. En tant qu’administrateur ou vendeur, j’aimerais avoir accès à une page reprenant toutes les commandes des clients/utilisateurs afin de procéder à la préparation et l’expédition des commandes.
 
-En tant qu’administrateur ou vendeur, j’aimerais avoir accès à une page reprenant toutes les commandes des clients/utilisateurs afin de procéder à la préparation et l’expédition des commandes.
+11. En tant qu’administrateur ou vendeur, j’aimerais avoir accès à un bouton de modification de la commande pour chaque commande afin de modifier les statuts de la commande.
 
-En tant qu’administrateur ou vendeur, j’aimerais avoir accès à un bouton de modification de la commande pour chaque commande afin de modifier les statuts de la commande.
+12. En tant qu’administrateur ou vendeur, j’aimerais avoir accès à une liste des utilisateurs afin de visualiser les profils de ces derniers.
 
-En tant qu’administrateur ou vendeur, j’aimerais avoir accès à une liste des utilisateurs afin de visualiser les profils de ces derniers.
-
-En tant qu’administrateur ou vendeur, j’aimerais avoir accès à un bouton de suppression de la produit pour chaque commande afin d'enlever les commandes qui ont été annulées.
+13. En tant qu’administrateur ou vendeur, j’aimerais avoir accès à un bouton de suppression de la produit pour chaque commande afin d'enlever les commandes qui ont été annulées.
 
 [Pour rappel :
  
