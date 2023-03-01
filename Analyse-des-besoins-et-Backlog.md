@@ -55,7 +55,7 @@ _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
 
 1. Présentation des principes de conception UI/UX 
 
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
+Afin d'offrir la meilleure expérience possible à l'utilisateur, il y a quelques principes ergonomiques que nous devons suivre. Tout d'abord, le site Web doit être cohérent. Les palettes de couleurs doivent être uniformes d'une page à l'autre, et les icônes doivent être les mêmes. Les termes utilisés sur le site doivent être homogènes partout. Deuxièmement, l'interface utilisateur doit être simple. L'utilisateur doit avoir le sentiment qu'il peut atteindre sa destination facilement. Il ne doit pas avoir l'impression que le site Web est un labyrinthe. Troisièmement, le site Web doit être responsive, rapide et évolutif. Il doit être compatible avec différents types d'appareils et de tailles d'écran, et le chargement des données ne doit pas prendre beaucoup de temps.
 
 2. Design
  
