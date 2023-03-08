@@ -1,17 +1,14 @@
 # Architecture 
 
-_[Schéma représentant l'architecture de l'application Web]_
 
-_[Explication textuelle du schéma]_
+![Schémas architecture](https://cdn.discordapp.com/attachments/895621431612805150/1083029676047487116/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3935343431323032313136323539383431302f3935373633343739303138343539353530372f756e6b6e6f776e2e706e67.png)
 
-_[ Toute information technique utile au projet.]_
+Notre architecture consiste en deux choses : un backend et un frontend.
 
-[ Pour rappel :
+Le frontend est le côté client du site web. Il est le vitrine du site web dans lequel l'utilisateur peut interagir aux éléments du site. Le frontend est composé de HTML, CSS, et Javascript, et son but est de prendre l'info des utilisateurs. Lorsqu'il reçoit des données de l'utilisateur, il envoi ces données sur la forme des requêtes aubackend.
 
-- Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent.  Le schéma est clair et légendé. 
-- Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent. 
-- Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.  
-]
+Le backend est le côté serveur du site web. Il n'est pas accessible aux utilisateurs, car il héberge et gère les informations qu'il reçoit. La partie API gère les requêtes HTTP appelées par l'user - qui demandent à récupérer des données spécifiques au système fichier (HTML, CSS, ou des images) ou la base des données. Ces requêtes peuvent être autorisées ou pas, et le backend enverra une réponse au frontend, qui l'affiche à l'utilisateur.
+
 
 # Backend
 
@@ -28,8 +25,33 @@ Exemples de ce qu'il ne faut pas faire :
 - "parce que c'est une technologie très utilisée sur Internet ]
 
 2. Organisation du code
+```
+Dev-Web-2023/
+├─ backend/
+│  ├─ index.js
+|  ├─ helpers/
+|  |  ├─ database.js
+|  |  ├─ ...
+|  ├─ routes/
+|  |  ├─ user.js
+|  |  ├─ ...
+├─ frontend/
+│  ├─ src/
+│  │  ├─ index.css
+│  │  ├─ index.js
+│  ├─ public/
+│  │  ├─ favicon.ico
+│  │  ├─ index.html
+├─ node_modules/
+├─ package.json
+```
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+### Explication
+* Le dossier `node_modules` contient tous les modules que nous utilisons dans Node.js.
+* Le fichier `package.json` permet de référencer le nom, la version, ainsi qu'une description du projet. Il permet également de créer des scripts que l'on peut ensuite appeler via la commande "npm" mais aussi de lister tout les packages installer dans NodeJS.
+* Le dossier `backend` qui sert à contenir les fichiers backend du site web. Il contient le fichier `server.js` qui sert à démarrer le server web grâce au module Express et ce via la commande "node backend/index.js". 
+* Finalement, nous retrouvons un dossier `frontend` qui contient lui-même deux sous-dossier, le premier appeler `src` qui stock tout les fichiers Javascript et CSS que nous avons besoin pour le site web et le second appeler `public` qui lui stock toutes les images et icons.
+
 
 3. Diagramme de classes UML
 
