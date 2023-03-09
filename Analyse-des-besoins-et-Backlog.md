@@ -15,7 +15,7 @@ Nous avons un contact pour le moment d’une fois par deux semaines, mais la fr�
 |--------------|-----------------------|--------------------|
 | Semaine de 06/02/2023   | Rendez-vous pour discuter de la vision globale du site web et pour définir les besoins de l'utilisateur                       |                    |
 | Semaine de 20/02/2023   | Rendez-vous pour discuter des éléments de design pour le frontend et pour définir les spécifications du design                      |                    |
-| Semaine de 06/03/2023   | Rendez-vous pour discuter de l'architecture du backend et des technologies à utiliser pour la mise en place de la base de données                       |                    |
+| Semaine de 06/03/2023 réunion reportée 13  | Rendez-vous pour discuter de l'architecture du backend et des technologies à utiliser pour la mise en place de la base de données                       |                    |
 
 
 # Description du Projet
