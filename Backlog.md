@@ -29,7 +29,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 7. En tant que client ou membre, j’aimerais accéder à une page de connexion avec un formulaire afin de me connecter à mon profil.
 
-8. En tant que client ou membre, j'aimerais accéder à une page de commande afin de revoir les articles que j'aimerais achêter.
+8. [En tant que client ou membre, j'aimerais accéder à une page de commande afin de revoir les articles que j'aimerais achêter.](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
 
 9. En tant que client ou membre, j'aimerais pouvoir choisir mon adresse dans la page de commande afin de confirmer le lieu de livraison de la commande.
 
