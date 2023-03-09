@@ -12,7 +12,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Description du projet : 
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes].  
 Notre client, Francois Charlier, Indépendant complémentaire, souhaite créer un magazine informatique hebdomadaire sous le même principe d'Altaya. Il a besoin d'un site pour la vente et la promotion explication du projet. 
 ## Technologies choisies
 
