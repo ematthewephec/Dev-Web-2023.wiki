@@ -7,13 +7,13 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
  Gabrielle Cruz | @GabrielleCruz99Official |  [Lien US] | US 3 panier[Lien US] 
  Matthew Everard | @ematthewephec |  [Lien US] | US 11 facturation  [Lien US] 
 [François Temmerman] | [FrancoisT97] |  [Lien US] |  US 12 modification profile[Lien US] 
-[Aurelle Awountsa] | @aurelle-awountsa | [Lien US] | [US 8 liste des commandes] 
+[Aurelle Awountsa] | @aurelle-awountsa | [Lien US] | [Lien US] 
 
 
-## Description du projet
+## Description du projet : 
 
 [Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
-
+Notre client, Francois Charlier, Indépendant complémentaire, souhaite créer un magazine informatique hebdomadaire sous le même principe d'Altaya. Il a besoin d'un site pour la vente et la promotion explication du projet. 
 ## Technologies choisies
 
 * Backend : Node JS
