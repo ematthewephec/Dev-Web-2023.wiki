@@ -4,9 +4,9 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
- Gabrielle Cruz | @GabrielleCruz99Official | [Lien US] | [Lien US] 
- Matthew Everard | @ematthewephec | [Lien US] | [Lien US] 
-[François Temmerman] | [FrancoisT97] | [Lien US] | [Lien US] 
+ Gabrielle Cruz | @GabrielleCruz99Official | US 3 panier [Lien US] | [Lien US] 
+ Matthew Everard | @ematthewephec |  US 11 facturation [Lien US] | [Lien US] 
+[François Temmerman] | [FrancoisT97] | US 12 modification profile [Lien US] | [Lien US] 
 [Aurelle Awountsa] | @aurelle-awountsa | [Lien US] | [Lien US] 
 
 
