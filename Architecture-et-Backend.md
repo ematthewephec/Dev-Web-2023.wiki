@@ -90,6 +90,7 @@ MariaDB et PostgreSQL, comme mentionné en haut, sont open-source, donc leurs lo
 
 
  Maria DB est une solution gratuite commercialement comme ce projet à pour but d'être un projet commercial, nous avons opté pour ce choix 
+Le client a déja de l'expérience avec Maria DB (son projet d'intégration) et pousse vers ce choix afin de pouvoir assurer la maintenance lui même. Afin de réduire un maximum, les couts de maintenance. 
 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
