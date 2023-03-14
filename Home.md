@@ -8,6 +8,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
  Matthew Everard | @ematthewephec |  [Lien US] | US 11 facturation  [Lien US] 
 [François Temmerman] | [FrancoisT97] |  [Lien US] |  US 12 modification profile[Lien US] 
 [Aurelle Awountsa] | @aurelle-awountsa | [Lien US] | [Lien US] 
+Quentin Roeland | @quentinrld |[Lien US] | [Lien US]
 
 
 ## Description du projet : 
