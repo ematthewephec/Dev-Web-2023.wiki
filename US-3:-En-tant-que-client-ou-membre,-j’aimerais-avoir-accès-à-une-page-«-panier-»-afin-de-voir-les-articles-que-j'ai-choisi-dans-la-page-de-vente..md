@@ -1,14 +1,12 @@
-  [Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US.   
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]  
-
 # Description, intérêt et objectif  
 
-[Explication détaillée de la fonctionnalité]   
+En choisissant d'acheter un nouveau produit ou un abonnement, le client ou le membre aura accès à une page de panier contenant une liste d'articles qu'il souhaite acheter. Cette liste d'articles choisis provient de la page du magasin où le client ou le membre a sélectionné les articles potentiels qu'il souhaitait avoir.  
 
 # Critères d'acceptation  
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]  
+- Un visiteur ne doit pas avoir accès à cette page avant de s'être enregistré sur le site.
+- Un client enregistré qui n'a pas mis d'articles dans son panier verra une liste vide lorsqu'il accède à cette page.
+- Lorsqu'un client enregistré a sélectionné et placé des articles dans son panier, il peut voir ces articles dans une liste.
 
 ## Validations fonctionnelles spécifiques à la US  
 [Par exemple :  
@@ -36,7 +34,8 @@ Par ex :
 
 ## Emplacement 
 
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]  
+- En tant que visiteur du site, je dois cliquer sur l'onglet "login" dans la navigation et entrer mes données d'identification valides dans les champs de données. Ensuite, je clique sur le bouton de connexion.
+- Une fois connecté, je dois avoir des articles dans mon panier en visitant d'abord la page de la boutique et en sélectionnant les articles que je veux. J'accède ensuite à la page du panier.
 
 ## Maquettes  
 
@@ -46,11 +45,13 @@ Par ex :
 
 ## Prérequis  
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]  
+- La base de données et le système d'enregistrement devraient déjà être mis en œuvre.
+- Le backend/API doit être mis en œuvre avec un route "panier".
+- Les articles sélectionnés dans la boutique doivent être stockés dans une liste temporaire à laquelle le panier peut accéder.
 
 ## Utilisation de l'API  
 
-[Liste des endpoints de l'API utilisés]  
+- Le route "/products" pour l'accès aux articles sur la page de vente
 
 ## Librairies  
 
@@ -65,4 +66,4 @@ Par ex :
 - Tâche 2 
 ...   
 
-+ Estimation du temps de réalisation
++ Estimation du temps de réalisation: 4 heures
