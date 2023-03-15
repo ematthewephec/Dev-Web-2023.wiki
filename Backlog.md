@@ -19,13 +19,13 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 2. [En tant que client ou membre, j'aimerais pouvoir appuyer un bouton afin d'ajouter un article dans la page de vente au panier.]()
 
-3. En tant que client ou membre, j’aimerais avoir accès à une page « panier » afin de voir les articles que j'ai choisi dans la page de vente.
+3. [En tant que client ou membre, j’aimerais avoir accès à une page « panier » afin de voir les articles que j'ai choisi dans la page de vente.](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-3:-En-tant-que-client-ou-membre,-j%E2%80%99aimerais-avoir-acc%C3%A8s-%C3%A0-une-page-%C2%AB-panier-%C2%BB-afin-de-voir-les-articles-que-j'ai-choisi-dans-la-page-de-vente.)
 
-4. En tant que client ou membre, j'aimerais pouvoir appuyer un bouton afin de supprimer un article du panier.
+4. En tant que client ou membre, j'aimerais supprimer un article du panier pour enlever les articles non-voulus dans mon panier.
 
-5. En tant que client ou membre, j'aimerais pouvoir appuyer un bouton afin de vider le panier que j'ai rempli.
+5. En tant que client ou membre, j'aimerais pouvoir vider mon panier que j'ai rempli afin .
 
-6. En tant qu’utilisateur, j’aimerais pouvoir remplir un formulaire d’inscription afin de me créer un profil utilisateur.
+6. En tant qu’utilisateur, j’aimerais pouvoir créer un profil utilisateur afin de me profiter aux services du site.
 
 7. En tant que client ou membre, j’aimerais accéder à une page de connexion avec un formulaire afin de me connecter à mon profil.
 
@@ -33,27 +33,31 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 9. En tant que client ou membre, j'aimerais pouvoir choisir mon adresse dans la page de commande afin de confirmer le lieu de livraison de la commande.
 
-10. En tant que client ou membre, j'aimerais appuyer un bouton afin de confirmer ma commande et procéder à l’achat d’un abonnement du magazine.
+10. En tant que client ou membre, j'aimerais confirmer ma commande afin de procéder à l’achat d’un abonnement du magazine.
 
 11. [En tant que client ou membre j’aimerais recevoir une facture par mail afin de payer ma commande d’abonnement au mensuel.](https://github.com/ematthewephec/Dev-Web-2023/wiki/En-tant-que-client-ou-membre-j%E2%80%99aimerais-recevoir-une-facture-par-mail-afin-de-payer-ma-commande-d%E2%80%99abonnement-au-mensuel.)
 
 12. En tant que client ou membre, j’aimerais avoir accès à une page « profil » reprenant mes infos personnelles afin de visualiser mon adresse de livraison, mon adresse mail etc.
 
-13. En tant que client ou membre, j’aimerais avoir un bouton afin de me permettre de modifier le formulaire reprenant mes informations personnelles telles que mon adresse, mon numéro de téléphone, etc.
+13. En tant que client ou membre, j’aimerais me permettre de modifier mes informations personnelles telles que mon adresse, mon numéro de téléphone, etc. afin de mettre à jour mes information personnelles. 
 
 14. En tant qu’administrateur ou vendeur, j’aimerais avoir accès à une page reprenant toutes les commandes des clients/utilisateurs afin de procéder à la préparation et l’expédition des commandes.
 
-15. En tant qu’administrateur ou vendeur, j’aimerais avoir accès à un bouton de modification de la commande pour chaque commande afin de modifier les statuts de la commande.
+15. En tant qu’administrateur ou vendeur, j’aimerais pouvoir ajouter des articles au boutique afin de mettre les nouveaux articles à vendre.
+
+15. En tant qu’administrateur ou vendeur, j’aimerais pouvoir modifier les détailles des articles en boutique afin de mettre à jour les contenues de chaque produit et leurs prix.
+
+15. En tant qu’administrateur ou vendeur, j’aimerais pouvoir modifier les statuts de la commande.
 
 16. En tant qu’administrateur ou vendeur, j’aimerais avoir accès à une liste des utilisateurs afin de visualiser les profils de ces derniers.
 
-17. En tant qu’administrateur ou vendeur, j’aimerais avoir accès à un bouton de suppression de la produit pour chaque commande afin d'enlever les commandes qui ont été annulées.
+17. En tant qu’administrateur ou vendeur, j’aimerais pouvoir supprimer la/les produit(s) pour chaque commande afin d'enlever les commandes qui ont été annulées.
 
-18. En tant que client ou membre, j'aimerais accèder à un page de contact avec une formulaire afin de contacter les administrateurs ou vendeurs lors des problèmes.
+18. En tant que client ou membre, j'aimerais accèder à un page de contact afin de contacter les administrateurs ou vendeurs lors des problèmes.
 
-19. En tant que client ou membre, j'aimerais accèder à une page avec un tableau afin de voir l'historique de mes achâts et mes abonnements.
+19. En tant que client ou membre, j'aimerais accèder à une page d'abonnements afin de voir les détailles et le status de mon abonnement en cours.
 
-20. En tant que client ou membre, j'aimerais accèder à une page d'abonnements afin de voir les détailles et le status de mon abonnement en cours.
+20. En tant que client ou membre, j'aimerais accèder à une page avec un tableau afin de voir l'historique de mes achâts et mes abonnements.
 
 21. En tant que client ou membre, j'aimerais pouvoir choisir mon adresse dans la page de commande afin de confirmer le lieu de livraison du magazine.
 
