@@ -31,6 +31,13 @@ Dans ce cas, nous avons choisi Node.js pour tels raisons. Premièrement, la tech
 | Django        | Python     | MVT                        | REST API par Django Rest Framework                 | PostgreSQL, MariaDB, MySQL                | Variation de response time et concurrence par rapport à l'implémentation du code par l'user et la capacité du server    | Système d'authentification utilisateur, outils pour éviter les menaces (e.g. injection SQL, cross-site scripting, etc)  |
 | Ruby on Rails | Ruby       | MVC                        | Native grâce à son architecture                    | PostgreSQL, SQLite, MySQL                 | Implémentation des fonctionnalités par RubyGems, serialisation et Active Record pour limiter la consommation de mémoire | Prévention des menaces IP spoofing, Devise pour l'authentification                                                      |
 
+References:
+- [Top 10 backend frameworks | Which is the best option for you?](https://blog.back4app.com/backend-frameworks/)
+- [10 Best Backend Frameworks for Web Development in 2023](https://medium.com/javarevisited/10-best-backend-frameworks-for-web-development-8d19e337f774)
+- [PHP vs. Ruby vs. Node.js – What is Best for your Project in 2021 ?](https://gbksoft.com/blog/php-vs-ruby-vs-node-js/)
+- [Which One is Most Demanding Back-End Web Framework between Laravel, Node.js and Django ?](https://www.geeksforgeeks.org/which-one-is-most-demanding-back-end-web-framework-between-laravel-node-js-and-django/)
+- [Node JS vs Ruby on Rails.](https://www.educba.com/node-js-vs-ruby-on-rails/)
+
 2. Organisation du code
 ```
 Dev-Web-2023/
