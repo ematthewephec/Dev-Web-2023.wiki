@@ -35,7 +35,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 10. En tant que client ou membre, j'aimerais appuyer un bouton afin de confirmer ma commande et procéder à l’achat d’un abonnement du magazine.
 
-11. [En tant que client ou membre j’aimerais recevoir une facture par mail afin de payer ma commande d’abonnement au mensuel.]()
+11. [En tant que client ou membre j’aimerais recevoir une facture par mail afin de payer ma commande d’abonnement au mensuel.](https://github.com/ematthewephec/Dev-Web-2023/wiki/En-tant-que-client-ou-membre-j%E2%80%99aimerais-recevoir-une-facture-par-mail-afin-de-payer-ma-commande-d%E2%80%99abonnement-au-mensuel.)
 
 12. En tant que client ou membre, j’aimerais avoir accès à une page « profil » reprenant mes infos personnelles afin de visualiser mon adresse de livraison, mon adresse mail etc.
 
