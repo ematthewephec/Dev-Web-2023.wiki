@@ -34,3 +34,20 @@ Si document publié :
 - GeeksforGeeks. (2021, 8 octobre). Which One is Most Demanding Back-End Web Framework between Laravel, Node.js and Django ? https://www.geeksforgeeks.org/which-one-is-most-demanding-back-end-web-framework-between-laravel-node-js-and-django/
 - Arkhipov, A. (2022, 16 janvier). The 8 Best Web Development Frameworks in 2022 — TechMagic. Blog | TechMagic. https://www.techmagic.co/blog/the-8-best-frameworks-for-web-development-in-2020/
 - Pedamkar, P. (2021b, mars 22). Node JS vs Ruby on Rails. EDUCBA. https://www.educba.com/node-js-vs-ruby-on-rails/
+
+## Database
+
+- Gupta, K. (2017, 22 juillet). MariaDB vs. MySQL vs. PostgreSQL In-Depth Comparison. Developers, Designers & Freelancers – FreelancingGig. https://www.freelancinggig.com/blog/2017/07/22/mariadb-vs-mysql-vs-postgresql-depth-comparison/
+- MariaDB vs. MySQL vs. PostgreSQL Comparison. (s. d.). DB Engines.https://db-engines.com/en/system/MariaDB%3BMySQL%3BPostgreSQL
+- Vital Beats. (s. d.). MariaDB vs MySQL vs PostgreSQL | What are the differences? StackShare. https://stackshare.io/stackups/mariadb-vs-mysql-vs-postgresql
+- Plesky, E. (2021, 9 juillet). MongoDB vs MariaDB : Which is Right for You? Plesk. https://www.plesk.com/blog/various/mariadb-vs-mongodb/
+- PostgreSQL vs. MySQL : What You Need to Know | Blog | Fivetran. (s. d.). FiveTran. https://www.fivetran.com/blog/postgresql-vs-mysql
+- Peterson, R. (2022, 26 février). MariaDB vs MySQL : What is the Difference Between MariaDB and MySQL. Guru99. https://www.guru99.com/mariadb-vs-mysql.html
+- Crowell, W. (2021, 9 septembre). PostgreSQL vs. MariaDB : Features, Performance, Use Cases. OpenLogic by Perforce. https://www.openlogic.com/blog/postgresql-vs-mariadb
+- GeeksforGeeks. (2021a, août 3). Difference between PostgreSQL and MongoDB. https://www.geeksforgeeks.org/difference-between-postgresql-and-mongodb/
+- MySQL Advantages and Disadvantages - techstrikers.com. (s. d.). TechStrikers. https://www.techstrikers.com/MySQL/advantages-and-disadvantages-of-mysql.php
+- PostgreSQL : a closer look at the object-relational database management system. (2022, 3 mars). IONOS Digitalguide. https://www.ionos.com/digitalguide/server/know-how/postgresql/
+- Editor. (2019, 15 octobre). Comparing Database Management Systems : MySQL, PostgreSQL, MSSQL Server, MongoDB, Elasticsearch and others. AltexSoft. https://www.altexsoft.com/blog/business/comparing-database-management-systems-mysql-postgresql-mssql-server-mongodb-elasticsearch-and-others/
+- Jethva, H. (2021, 28 septembre). MariaDB vs MySQL – What’s the Difference ? (Pros and Cons). Cloud Infrastructure Services. https://cloudinfrastructureservices.co.uk/mariadb-vs-mysql/
+- Techopedia. (2011, 20 septembre). GNU General Public License (GPL). Techopedia.Com. https://www.techopedia.com/definition/3501/gnu-general-public-license-gpl
+- Node.js - Introduction. (s. d.). TutorialsPoint. https://www.tutorialspoint.com/nodejs/nodejs_introduction.htm
