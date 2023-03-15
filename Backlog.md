@@ -45,9 +45,11 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 15. En tant qu’administrateur ou vendeur, j’aimerais pouvoir ajouter des articles au boutique afin de mettre les nouveaux articles à vendre.
 
-15. En tant qu’administrateur ou vendeur, j’aimerais pouvoir modifier les détailles des articles en boutique afin de mettre à jour les contenues de chaque produit et leurs prix.
+15. En tant qu’administrateur ou vendeur, j’aimerais pouvoir modifier les détailles des articles en boutique afin de mettre à jour les contenus de chaque produit et leurs prix.
 
-15. En tant qu’administrateur ou vendeur, j’aimerais pouvoir modifier les statuts de la commande.
+15. En tant qu’administrateur ou vendeur, j’aimerais pouvoir supprimer des articles au boutique afin d'enlever les produits qui ne sont plus disponibles.
+
+15. En tant qu’administrateur ou vendeur, j’aimerais pouvoir modifier les statuts de chaque commande afin d'informer les clients ou membres.
 
 16. En tant qu’administrateur ou vendeur, j’aimerais avoir accès à une liste des utilisateurs afin de visualiser les profils de ces derniers.
 
