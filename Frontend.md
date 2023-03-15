@@ -4,7 +4,7 @@
 Dans le cadre de la réalisation de ce projet, nous avons opté pour developper le frontend de l'application web en **REACT**
 
 1. Justification du choix du framework JS<br>
-Un** framework **est une collection de plusieurs librairies, une architecture minimale de projet et un ensemble de scripts pour vous simplifier le développement.
+Un **framework** est une collection de plusieurs librairies, une architecture minimale de projet et un ensemble de scripts pour vous simplifier le développement.
 Un **framework JavaScript** est une bibliothèque de fonctions pré-écrites en JavaScript facilitant le développement d'applications fondées sur JavaScript.
 Il existe plusieurs framework Js parmi lesquels nous avons les plus utilisés React, Angular, Vue
 
@@ -56,7 +56,8 @@ Graphisme : Lorsqu'on développe en programmation, cela nous permet d'avoir une 
 
 3. Organisation du code
 
-![Architecture des fichiers react](https://github.com/ematthewephec/Dev-Web-2023/blob/main/architecture%20react.png)
+![Architecture des fichiers react](https://github.com/ematthewephec/Dev-Web-2023/blob/main/architecture%20react.png)<br>
+
 4. Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
@@ -76,5 +77,5 @@ Graphisme : Lorsqu'on développe en programmation, cela nous permet d'avoir une 
 ### Exemple
 
 Avec React, on réalise l'interface utilisateur et nous prendrons dans ce cas la page de connexion.
-1. Lorsqu'un utilisateur est sur la page de connexion, il remplie le formulaire avec ses identifians; ces derniers seront envoyés  à l'API sous forme de requête HTTP, une fois l'API les reçoient les trasmet au backend qui sait comment traité ces informations selon qu'elles sont correctes ou pas.
-2. Une fois le backend traite ces informations, il les renvoient souvent au format JSON et selon si les informations ont été correct ou pas, le frontend affichera la page d'accueil ou alors une page 404 NOT FOUND ou encore affichera tout simplement un message d'érreur permettant à l'utilisateur de savoir où se trouve l'erreur.
+* Lorsqu'un utilisateur est sur la page de connexion, il remplie le formulaire avec ses identifians; ces derniers seront envoyés  à l'API sous forme de requête HTTP, une fois l'API les reçoient les trasmet au backend qui sait comment traité ces informations selon qu'elles sont correctes ou pas.
+* Une fois le backend traite ces informations, il les renvoient souvent au format JSON et selon si les informations ont été correct ou pas, le frontend affichera la page d'accueil ou alors une page "404 NOT FOUND" ou encore affichera tout simplement un message d'érreur permettant à l'utilisateur de savoir où se trouve l'erreur.
