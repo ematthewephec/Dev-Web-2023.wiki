@@ -6,7 +6,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 --- | ------------- | ---------- | -------------- 
  Gabrielle Cruz | @GabrielleCruz99Official |  [Lien US] | US 3 panier[Lien US] 
  Matthew Everard | @ematthewephec |  [Lien US] | US 11 facturation  [Lien US] 
-[François Temmerman] | [FrancoisT97] |  [Us Page profil](https://github.com/ematthewephec/Dev-Web-2023/wiki/En-tant-que-client-ou-membre,-j%E2%80%99aimerais-avoir-acc%C3%A8s-%C3%A0-une-page-%C2%AB-profil-%C2%BB-reprenant-mes-infos-personnelles-afin-de-visualiser-mon-adresse-de-livraison,-mon-adresse-mail-etc.) |  US 12 modification profile[Lien US] 
+François Temmerman | @FrancoisT97 |  [Us Page profil](https://github.com/ematthewephec/Dev-Web-2023/wiki/En-tant-que-client-ou-membre,-j%E2%80%99aimerais-avoir-acc%C3%A8s-%C3%A0-une-page-%C2%AB-profil-%C2%BB-reprenant-mes-infos-personnelles-afin-de-visualiser-mon-adresse-de-livraison,-mon-adresse-mail-etc.) |  US 12 modification profile[Lien US] 
 [Aurelle Awountsa] | @aurelle-awountsa | [Lien US] | [Lien US] 
 Quentin Roeland | @quentinrld |[Lien US] | [Lien US]
 
