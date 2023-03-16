@@ -5,12 +5,12 @@ US n11
 Us perso Auteur : Everard Matthew
 
 Cette Us concerne la fonction facturation du site web, elle sera utilisé par chaque
-utilisateur enregistré qui souhaite confirmer une commande et la payer. <br>
-L'utilisateur enregistré clique sur un bouton confirmer panier, ensuite il est reçoit un mail facture avec son récapitulatif de commande ainsi queles informations nécessaires au paiement <br>
+client ou membre  qui souhaite confirmer une commande et la payer. <br>
+client ou membre  clique sur un bouton confirmer panier, ensuite il est reçoit un mail facture avec son récapitulatif de commande ainsi queles informations nécessaires au paiement <br>
 Cette facture permet la confirmation de la commande en la payant sous le délai imposé. <br>
  
 
-L'utilisateur recevra une facture par mail qui sera envoyer par notre site web en backend.<br>
+client ou membre  recevra une facture par mail qui sera envoyer par notre site web en backend.<br>
 Le design la page est simpliste et ressemble à une facturation classique dans le commerce. <br>
 Le code sera en backend dans l'api (/facture). <br>
 le commerçant peut aller sur le site la page admin qui lui affiche l'historique des commandes et leurs statuts quand il se connecte. <br>
@@ -25,7 +25,7 @@ La commande sera validé lors du paiement du client enregistré et de la confirm
 # Critères d'acceptation:
 
 Présence du bouton confirmation de la commande sur la page panier.
-Récuperation des données commandes dans la db.
+Récupération des données commandes dans la db.
 génération du mail.
 envoi automatique du mail.
 mail comportant les informations de la DB.
@@ -63,11 +63,11 @@ La facture s'affiche dans la boite mail du client et est générée par le site 
 ## Contraintes:
 Le client aimerait une solution de paiement non-automatiser afin de ne pas pénaliser un client en cas de petit retard supplémentaire au délais<br>
 La maquette ci-dessous illustre un exemple de mail <br>
-Le client à une préférence sur la methode d'envoi par mail car ça permet au client de gardé le mail comme on garde un courrier.  <br>
+Le client à une préférence sur la méthode d'envoi par mail car ça permet au client de gardé le mail comme on garde un courrier.  <br>
 
 ## Dépendances techniques.
 Cette page à besoin d'un backend fonctionnel. <br>
-Que le package NPM de nodemailer soit installé <br>
+Que le package NPM de Nodemailer soit installé <br>
 Que le serveur mail de L'informateur soit opérationnel.<br>
 Que le backend et ses modules sont à jour et compatibles entre eux. <br>
 
@@ -75,7 +75,7 @@ Que le backend et ses modules sont à jour et compatibles entre eux. <br>
 Les informations de commande ainsi que l'adresse mail sont récupérer en DB.<br>
 
 ## L'API:
-La facture sera géré par du JS (en backend).L'api en backend Génere la facture en fonction des informations reçue par la DB. 
+La facture sera géré par du JS (en backend).L'api en backend Génère la facture en fonction des informations reçue par la DB. 
 
 ## Découpage en tache: 
 * Il faut installer le pack NPM de NodeMailer. 
