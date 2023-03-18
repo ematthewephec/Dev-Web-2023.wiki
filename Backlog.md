@@ -12,7 +12,8 @@ _Elles doivent être nommées comme demandées et TRIEES PAR ORDRE DE PRIORITE, 
 _Les plus prioritaire doivent être bien décrites comme demandée._
 _ATTENTION : si vous désirez décrire, voire même encoder les user story ailleurs dans un outil par exemple, il faut **mettre ici le lien** pour y accéder.]_
 
-_[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
+_[Pour les US persos : Indiquer le nom de l'étudiant responsable]_   
+[Template](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
 
 1. [En tant que client ou membre, j'aimerais avoir accès à une page de vente afin de consulter le catalogue des articles en vente.
 ](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
