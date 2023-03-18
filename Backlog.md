@@ -16,7 +16,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 [Template](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
 
 1. [En tant que client ou membre, j'aimerais avoir accès à une page de vente afin de consulter le catalogue des articles en vente.
-](https://github.com/ematthewephec/Dev-Web-2023/wiki/US1) 
+](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-1:En-tant-que-client-ou-membre,-j'aimerais-avoir-acc%C3%A8s-%C3%A0-une-page-afin-de-consulter-le-catalogue-des-articles-en-vente.) 
 
 2. [En tant que client ou membre, j'aimerais pouvoir appuyer un bouton afin d'ajouter un article dans la page de vente au panier.]()
 
