@@ -1,14 +1,12 @@
-  [Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US.   
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]  
-
 # Description, intérêt et objectif  
 
-[Explication détaillée de la fonctionnalité]   
+Un utilisateur arrivant sur le site qu'il soit connecter ou non, doit pouvoir avoir accès à une pages sur laquelle il pourra retrouver une liste avec tous les articles qui sont disponibles à la vente ou à l'abonnement sur le site. Les articles seront présentés l'un après l'autre avec une image représentative et un petit texte résumant le produit. 
 
 # Critères d'acceptation  
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]  
+- Un visiteur non connecter peu avoir accès à la liste des articles
+- En cas d'absence d'article, un message s'affiche 
+- L'affichage ce fait comme souhaité avec un ou plusieurs articles
 
 ## Validations fonctionnelles spécifiques à la US  
 [Par exemple :  
@@ -20,17 +18,10 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Validations génériques  
 
-[Les critères choisis par votre équipe et applicables à toutes vos US.   
-
-Par ex :  
-
-* La US est couverte par plusieurs tests unitaires, et tous les tests passent 
-* Le taux de couverture de test de la US est de min XX % 
-* Le client a testé lui-même la US et l'a validée 
-* Au moins un autre développeur a fait une "review de code" 
-* Le code de la US est déployé sur la branche production 
-* La documentation de la US est réalisée 
-* ... ]   
+[] Les éléments utiliser pour l'US ont un code coverage de minimum 70%
+[] L'US est couverte par des testes unitaire
+[] L'US est responsive pour les téléphone et tablette
+[] La review du code a été faite par un autre membre de l'équipe 
 
 # Apparence / Layout  
 
