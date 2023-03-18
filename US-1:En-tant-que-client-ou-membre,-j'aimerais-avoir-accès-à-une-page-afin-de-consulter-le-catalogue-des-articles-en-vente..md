@@ -31,7 +31,7 @@ Un utilisateur arrivant sur le site qu'il soit connecter ou non, doit pouvoir av
 
 ## Maquettes  
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]  
+![image](https://user-images.githubusercontent.com/71373028/226135032-0ea29ee2-014a-49e3-93ba-106421a01b8f.png)
 
 # Dépendances techniques  
 
