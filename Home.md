@@ -8,7 +8,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
  Matthew Everard | @ematthewephec |  [Lien US] | US 11 facturation  [Lien US] 
 François Temmerman | @FrancoisT97 |  [Us Page profil](https://github.com/ematthewephec/Dev-Web-2023/wiki/En-tant-que-client-ou-membre,-j%E2%80%99aimerais-avoir-acc%C3%A8s-%C3%A0-une-page-%C2%AB-profil-%C2%BB-reprenant-mes-infos-personnelles-afin-de-visualiser-mon-adresse-de-livraison,-mon-adresse-mail-etc.) |  US 12 modification profile[Lien US] 
 [Aurelle Awountsa] | @aurelle-awountsa | [Page des commande](https://github.com/ematthewephec/Dev-Web-2023/wiki/Us-8-:-En-tant-que-client-ou-membre,-j'aimerais-acc%C3%A9der-%C3%A0-une-page-de-commande-afin-de-revoir-les-articles-que-j'aimerais-ach%C3%AAter.) | US-8 
-Quentin Roeland | @quentinrld |[US-1 : page articles](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-1:En-tant-que-client-ou-membre,-j'aimerais-avoir-acc%C3%A8s-%C3%A0-une-page-afin-de-consulter-le-catalogue-des-articles-en-vente.) | [Lien US]
+Quentin Roeland | @quentinrld |[US-1 : page articles](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-1:En-tant-que-client-ou-membre,-j'aimerais-avoir-acc%C3%A8s-%C3%A0-une-page-afin-de-consulter-le-catalogue-des-articles-en-vente.) | [US-1 : page articles](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-1:En-tant-que-client-ou-membre,-j'aimerais-avoir-acc%C3%A8s-%C3%A0-une-page-afin-de-consulter-le-catalogue-des-articles-en-vente.)
 
 
 ## Description du projet : 
