@@ -57,4 +57,4 @@ L'impact sur la base de données est minime, puisqu'il suffit de charger tous le
 - Écrire la logique dans le bouton `add` qui ajoute le produit au `localStorage` ou au `sessionStorage`.
 - Afficher la liste dans `localStorage` ou `sessionStorage` dans une fenêtre dropdown ou pop-up 
 
-+ Estimation du temps de réalisation: 4 heures
+Estimation du temps de réalisation: 4 heures
