@@ -18,17 +18,9 @@ En choisissant d'acheter un nouveau produit ou un abonnement, le client ou le me
 
 ## Validations génériques  
 
-[Les critères choisis par votre équipe et applicables à toutes vos US.   
-
-Par ex :  
-
-* La US est couverte par plusieurs tests unitaires, et tous les tests passent 
-* Le taux de couverture de test de la US est de min XX % 
-* Le client a testé lui-même la US et l'a validée 
-* Au moins un autre développeur a fait une "review de code" 
-* Le code de la US est déployé sur la branche production 
-* La documentation de la US est réalisée 
-* ... ]   
+* Les éléments utiliser pour l'US ont un code coverage de minimum 70% 
+* L'US est couverte par des testes unitaire [] L'US est responsive pour les téléphone et tablette 
+* La review du code a été faite par un autre membre de l'équipe 
 
 # Apparence / Layout  
 
