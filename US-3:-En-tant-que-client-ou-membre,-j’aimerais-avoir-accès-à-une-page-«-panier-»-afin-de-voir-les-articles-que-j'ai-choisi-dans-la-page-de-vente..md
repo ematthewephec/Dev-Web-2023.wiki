@@ -8,14 +8,12 @@ En choisissant d'acheter un nouveau produit ou un abonnement, le client ou le me
 - Un client enregistré qui n'a pas mis d'articles dans son panier verra une liste vide lorsqu'il accède à cette page.
 - Lorsqu'un client enregistré a sélectionné et placé des articles dans son panier, il peut voir ces articles dans une liste.
 
-## Validations fonctionnelles spécifiques à la US  
-[Par exemple :  
+## Validations fonctionnelles spécifiques à la US   
 
 - En tant que visiteur du site, je dois cliquer sur l'onglet "login" dans la navigation et entrer mes données d'identification valides dans les champs de saisie. Ensuite, je clique sur le bouton de connexion.
 - Une fois connecté, je dois avoir des articles dans mon panier en visitant d'abord la page de la boutique et en sélectionnant les articles que je veux. J'accède ensuite à la page du panier.
 - Comme je suis maintenant dans le panier, je devrais pouvoir voir les articles que j'ai sélectionnés dans la boutique.
 
-Traduit avec www.DeepL.com/Translator (version gratuite)
 
 ## Validations génériques  
 
@@ -52,11 +50,13 @@ Traduit avec www.DeepL.com/Translator (version gratuite)
 
 ## Impact sur la DB  
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]  
+En soi, cette fonctionnalité n'aura pas d'impact direct sur la base de données, puisque nous ne faisons qu'afficher les articles du panier sur une nouvelle page.
 
 # Découpage en tâches  
-- Tâche 1 
-- Tâche 2 
-...   
 
-+ Estimation du temps de réalisation: 4 heures
+- Ajouter un nouveau module `basket` dans React
+- Ajouter le nouveau module au routage de l'application React
+- Ajouter une section dans la page qui contiendra la liste des articles du panier
+- Écrire la logique qui affichera la liste des articles depuis `localStorage` ou `sessionStorage` dans la section ajoutée.
+
+Estimation du temps de réalisation: 4 heures
