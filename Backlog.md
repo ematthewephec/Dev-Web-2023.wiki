@@ -24,7 +24,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 4. [En tant que client ou membre, j'aimerais supprimer un article du panier pour enlever un article non-voulu dans mon panier.](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-04:-En-tant-que-client-ou-membre,-j'aimerais-supprimer-un-article-du-panier-pour-enlever-un-article-non-voulu-dans-mon-panier.)
 
-5. [En tant que client ou membre, j'aimerais pouvoir vider mon panier que j'ai rempli afin d'enlever tous les articles non-voulus dans mon panier.]()
+5. [En tant que client ou membre, j'aimerais pouvoir vider mon panier que j'ai rempli afin d'enlever tous les articles non-voulus dans mon panier.](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-05:-En-tant-que-client-ou-membre,-j'aimerais-pouvoir-vider-mon-panier-que-j'ai-rempli-afin-d'enlever-tous-les-articles-non-voulus-dans-mon-panier.)
 
 6. En tant qu’utilisateur, j’aimerais pouvoir créer un profil utilisateur afin de me profiter aux services du site.
 
