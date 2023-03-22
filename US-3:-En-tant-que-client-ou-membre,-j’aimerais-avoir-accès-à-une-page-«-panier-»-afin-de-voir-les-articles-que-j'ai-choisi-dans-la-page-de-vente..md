@@ -11,10 +11,11 @@ En choisissant d'acheter un nouveau produit ou un abonnement, le client ou le me
 ## Validations fonctionnelles spécifiques à la US  
 [Par exemple :  
 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.    
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire :      
-	- Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil     
-	- Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.   ]  
+- En tant que visiteur du site, je dois cliquer sur l'onglet "login" dans la navigation et entrer mes données d'identification valides dans les champs de saisie. Ensuite, je clique sur le bouton de connexion.
+- Une fois connecté, je dois avoir des articles dans mon panier en visitant d'abord la page de la boutique et en sélectionnant les articles que je veux. J'accède ensuite à la page du panier.
+- Comme je suis maintenant dans le panier, je devrais pouvoir voir les articles que j'ai sélectionnés dans la boutique.
+
+Traduit avec www.DeepL.com/Translator (version gratuite)
 
 ## Validations génériques  
 
