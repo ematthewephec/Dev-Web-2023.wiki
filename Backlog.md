@@ -22,7 +22,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 3. [En tant que client ou membre, j’aimerais avoir accès à une page « panier » afin de voir les articles que j'ai choisi dans la page de vente.](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-03:-En-tant-que-client-ou-membre,-j%E2%80%99aimerais-avoir-acc%C3%A8s-%C3%A0-une-page-%C2%AB-panier-%C2%BB-afin-de-voir-les-articles-que-j'ai-choisi-dans-la-page-de-vente.)
 
-4. En tant que client ou membre, j'aimerais supprimer un article du panier pour enlever les articles non-voulus dans mon panier.
+4. [En tant que client ou membre, j'aimerais supprimer un article du panier pour enlever un article non-voulu dans mon panier.](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-04:-En-tant-que-client-ou-membre,-j'aimerais-supprimer-un-article-du-panier-pour-enlever-les-articles-non-voulus-dans-mon-panier.)
 
 5. En tant que client ou membre, j'aimerais pouvoir vider mon panier que j'ai rempli afin .
 
