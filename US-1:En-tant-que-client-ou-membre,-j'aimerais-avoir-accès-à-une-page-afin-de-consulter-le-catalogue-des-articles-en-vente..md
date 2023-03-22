@@ -18,10 +18,10 @@ Un utilisateur arrivant sur le site qu'il soit connecter ou non, doit pouvoir av
 
 ## Validations génériques  
 
-[] Les éléments utiliser pour l'US ont un code coverage de minimum 70%
-[] L'US est couverte par des testes unitaire
-[] L'US est responsive pour les téléphone et tablette
-[] La review du code a été faite par un autre membre de l'équipe 
+- [ ] Les éléments utiliser pour l'US ont un code coverage de minimum 70%   
+- [ ] L'US est couverte par des testes unitaire    
+- [ ] L'US est responsive pour les téléphone et tablette   
+- [ ] La review du code a été faite par un autre membre de l'équipe    
 
 # Apparence / Layout  
 
