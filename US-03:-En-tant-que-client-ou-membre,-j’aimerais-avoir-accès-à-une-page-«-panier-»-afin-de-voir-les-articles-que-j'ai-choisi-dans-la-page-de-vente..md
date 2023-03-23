@@ -1,6 +1,6 @@
 # Description, intérêt et objectif  
 
-En choisissant d'acheter un nouveau produit ou un abonnement, le client ou le membre aura accès à une page de panier contenant une liste d'articles qu'il souhaite acheter. Cette liste d'articles choisis provient de la page du magasin où le client ou le membre a sélectionné les articles potentiels qu'il souhaitait avoir.  
+En choisissant d'acheter un nouveau produit ou un abonnement, le client ou le membre aura accès à une page de panier contenant une liste d'articles qu'il souhaite acheter. Cette liste d'articles choisis provient de la page du magasin où le client ou le membre a sélectionné les articles potentiels qu'il souhaitait avoir. [US 02]
 
 # Critères d'acceptation  
 
