@@ -36,13 +36,13 @@ En choisissant d'acheter un nouveau produit ou un abonnement, le client ou le me
 
 ## Prérequis  
 
-- La base de données et le système d'enregistrement devraient déjà être mis en œuvre.
-- Le backend/API doit être mis en œuvre avec un route "panier".
+- La base de données devraient déjà être mis en œuvre.
+- Le backend/API doit être mis en œuvre avec un route `/products`.
 - Les articles sélectionnés dans la boutique doivent être stockés dans une liste temporaire à laquelle le panier peut accéder.
 
 ## Utilisation de l'API  
 
-- Le route "/products" pour l'accès aux articles sur la page de vente
+- Le route `/products` pour l'accès aux articles sur la page de vente
 
 ## Librairies  
 
