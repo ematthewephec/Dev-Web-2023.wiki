@@ -31,6 +31,7 @@ En choisissant d'acheter un nouveau produit ou un abonnement, le client ou le me
 ## Maquettes  
 
 [Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]  
+![Mockup](https://cdn.discordapp.com/attachments/913185675073970249/1088391612180221982/image.png)
 
 # Dépendances techniques  
 
