@@ -15,12 +15,20 @@ Vu que nous avons chacun des obligations soit en tant que travailleur ou en TFE.
 ## Git 
 
 _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
+ 
+Chaque membre a cloné le projet depuis Github et dispose d'un environnement de travail local. Depuis la branche de développement, chaque membre a créé des branches liées à la tâche sur laquelle il travaille, afin d'éviter les conflits de codage.
 
 ## Gestionnaire de tâches
 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
+Dans le cadre de notre projet, Nous utilisons Trello. c’est un outil de gestion des tâches d'équipe qui nous facilite le suivi du projet en cours. Avec Trello, chaque tâche(user stories, tâche techniques,…)  est représentée par une carte qu’on peut organiser en listes et tableaux et attribuer aux membres de l'équipe.  Les avantages de Trello sont nombreux : il permet d'avoir une vue d'ensemble claire et structurée des projets, facilite la communication et la collaboration entre les membres de l'équipe, offre une grande souplesse d'utilisation grâce à ses nombreuses fonctionnalités et intégrations, et permet de suivre efficacement l'avancement des tâches et du projet. Bref, Trello est un outil indispensable pour gérer les tâches de votre équipe. Nous avons divise en plusieurs colonnes Backlog, TECHNICAL TASKS, NON-TECHNICAL TASKS,PLANNING | REFINEMENT, PLANNING | READY FOR WORK, EXECUTION | TO DO NEXT, EXECUTION | IN PROGRESS, EXECUTION | INTERNAL REVIEW.
+
+
 ## Gestionnaire de temps
+ 
+
+Clockify est un outil de gestion du temps qui nous permet de suivre la durée de travail des membres de notre équipe sur notre projet. Avec Clockify, les utilisateurs peuvent facilement créer des tâches, les affecter à des projets et les enregistrer avec un simple chronomètre.  Les avantages de Clockify sont nombreux : il gère le temps de travail avec précision et efficacité, nous donne un aperçu clair de l'activité de l'équipe, permet de détecter rapidement les tâches qui prennent trop de temps et les optimiser. Il nous offre une intégration transparente avec les autres outils de gestion de projet Intégration d'outils. En bref, Clockify est un outil indispensable pour gérer le temps de votre équipe et maximiser la productivité.
 
 ## Outils de communication et de partage
 
