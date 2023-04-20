@@ -38,7 +38,7 @@ Discord est une application de chat qui permet la communication et le partage en
 
 _[IDE, extensions, test, etc...]_
 
-Pour notre projet, nous utilisons deux outils IDE pour développer et tester les fonctionnalités: Visual Studio Code et Jetbrains Webstorm. 
+Pour notre projet, nous utilisons deux outils IDE pour développer et tester les fonctionnalités: Visual Studio Code et Jetbrains Webstorm, et Postman pour verifier notre API.
 
 ## Autres outils
 
