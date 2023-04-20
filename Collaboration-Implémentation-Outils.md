@@ -32,9 +32,13 @@ Clockify est un outil de gestion du temps qui nous permet de suivre la durée de
 
 ## Outils de communication et de partage
 
+Discord est une application de chat qui permet la communication et le partage entre les membres du groupe. Nous pouvons faire les démos des fonctionnalités ou avoir des discussions sur l’avancement du projet. 
+
 ## Outils de développement
 
 _[IDE, extensions, test, etc...]_
+
+Pour notre projet, nous utilisons deux outils IDE pour développer et tester les fonctionnalités: Visual Studio Code et Jetbrains Webstorm. 
 
 ## Autres outils
 
