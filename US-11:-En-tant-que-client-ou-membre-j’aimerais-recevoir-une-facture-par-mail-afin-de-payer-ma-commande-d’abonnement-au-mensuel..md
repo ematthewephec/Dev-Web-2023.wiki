@@ -87,6 +87,9 @@ La facture sera géré par du JS (en backend).L'api en backend Génère la factu
 
 ### Maquette:
 
+![image](https://user-images.githubusercontent.com/64141240/234663538-30aa6e23-397d-452f-a2fd-254a1af59fef.png)
+
+
 
 ## Temps Estimé:
 10H
