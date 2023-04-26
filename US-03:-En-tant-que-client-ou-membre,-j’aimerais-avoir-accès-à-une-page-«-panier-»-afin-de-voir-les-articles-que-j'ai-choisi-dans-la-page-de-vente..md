@@ -30,8 +30,19 @@ En choisissant d'acheter un nouveau produit ou un abonnement, le client ou le me
 
 ## Maquettes  
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]  
-![Mockup](https://cdn.discordapp.com/attachments/913185675073970249/1088391612180221982/image.png)
+[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+
+Pour acceder la page panier:
+
+![Access Mockup](https://cdn.discordapp.com/attachments/1100763066557284353/1100815038014574592/image.png)  
+
+Un panier vide:
+
+![Empty Basket Mockup](https://cdn.discordapp.com/attachments/1100763066557284353/1100815805400223846/image.png)
+
+Un panier rempli:
+
+![Basket Mockup](https://cdn.discordapp.com/attachments/1100763066557284353/1100816217155055646/image.png)
 
 # Dépendances techniques  
 
@@ -39,25 +50,28 @@ En choisissant d'acheter un nouveau produit ou un abonnement, le client ou le me
 
 - La base de données devraient déjà être mis en œuvre.
 - Le backend/API doit être mis en œuvre avec un route `/products`.
-- Les articles sélectionnés dans la boutique doivent être stockés dans une liste temporaire à laquelle le panier peut accéder.
+- Les articles sélectionnés dans la boutique doivent être stockés dans une table `Baskets` dans la base de données.
 
 ## Utilisation de l'API  
 
 - Le route `/products` pour l'accès aux articles sur la page de vente
+- Le route `/baskets/:userId` afin d'accèder le panier du client ou membre 
 
 ## Librairies  
 
-[Librairies nécessaires pour l'implémentation de la US]  
+- Axios dans React pour l'appel de backend à partir du frontend
+- Dotenv dans Node.js pour accèder les variables d'environnement dans 
 
 ## Impact sur la DB  
 
-En soi, cette fonctionnalité n'aura pas d'impact direct sur la base de données, puisque nous ne faisons qu'afficher les articles du panier sur une nouvelle page.
+En soi, cette fonctionnalité possède d'impact direct sur la base de données, puisque nous l'appelons pour prendre le panier du client et afficher les articles du panier sur une nouvelle page.
 
 # Découpage en tâches  
 
-- Ajouter un nouveau module `basket` dans React
-- Ajouter le nouveau module au routage de l'application React
-- Ajouter une section dans la page qui contiendra la liste des articles du panier
-- Écrire la logique qui affichera la liste des articles depuis `localStorage` ou `sessionStorage` dans la section ajoutée.
+- [x] Ajouter un nouveau module `basket` dans React
+- [x] Ajouter le nouveau module au routage de l'application React
+- [x] Ajouter une section dans la page qui contiendra la liste des articles du panier
+- [x] Écrire la logique qui affichera la liste des articles depuis la base des données dans la section ajoutée.
+- [] Écrire des tests unitaires pour couvrir tous les cas de validation.
 
 Estimation du temps de réalisation: 4 heures
