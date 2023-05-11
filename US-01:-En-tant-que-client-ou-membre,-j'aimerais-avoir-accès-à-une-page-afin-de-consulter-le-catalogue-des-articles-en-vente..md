@@ -52,11 +52,11 @@ Pour l'implémentation de cette US il sera nécessaire d'utiliser certain compos
 L'US ne fait que lire dans la base de données sur la table articles 
 
 # Découpage en tâches  
-- [ ] implémentation de la route backend 
-- [ ] création du composant articlecarte qui pourra etre utiliser dans la page pour afficher les éléments
-- [ ] création de la page article qui prendra en compte les carte précédemment créer 
-- [ ] création du lien entre les cartes et la page avec les données récupérer par la route backend 
-- [ ] création du style de la page et des carte 
+- [x] implémentation de la route backend 
+- [x] création du composant articlecarte qui pourra etre utiliser dans la page pour afficher les éléments
+- [x] création de la page article qui prendra en compte les carte précédemment créer 
+- [x] création du lien entre les cartes et la page avec les données récupérer par la route backend 
+- [x] création du style de la page et des carte 
 - [ ] testing de l'US
 
 + Estimation du temps de réalisation : 8h
