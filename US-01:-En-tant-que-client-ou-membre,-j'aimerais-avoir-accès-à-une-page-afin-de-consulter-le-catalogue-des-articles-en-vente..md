@@ -27,7 +27,7 @@ Un utilisateur arrivant sur le site qu'il soit connecter ou non, doit pouvoir av
 
 ## Emplacement 
 
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]  
+Dans le site, la page avec les différents articles est directement accessible dans la navigation dans l'onglet articles de la navigation
 
 ## Maquettes  
 
@@ -37,23 +37,26 @@ Un utilisateur arrivant sur le site qu'il soit connecter ou non, doit pouvoir av
 
 ## Prérequis  
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]  
+Pour commencer à travailler sur cette US il est nécessaire que dans la base de données il y ai une table pour stocker les articles utiliser   
 
 ## Utilisation de l'API  
 
-[Liste des endpoints de l'API utilisés]  
+Il y a un end point dans l'API qui va rechercher les informations des articles pour les utiliser dans les cartes d'article
 
 ## Librairies  
 
-[Librairies nécessaires pour l'implémentation de la US]  
+Pour l'implémentation de cette US il sera nécessaire d'utiliser certain composant de react-bootstrap 
 
 ## Impact sur la DB  
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]  
+L'US ne fait que lire dans la base de données sur la table articles 
 
 # Découpage en tâches  
-- Tâche 1 
-- Tâche 2 
-...   
+- [ ] implémentation de la route backend 
+- [ ] création du composant articlecarte qui pourra etre utiliser dans la page pour afficher les éléments
+- [ ] création de la page article qui prendra en compte les carte précédemment créer 
+- [ ] création du lien entre les cartes et la page avec les données récupérer par la route backend 
+- [ ] création du style de la page et des carte 
+- [ ] testing de l'US
 
-+ Estimation du temps de réalisation
++ Estimation du temps de réalisation : 8h
