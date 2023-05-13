@@ -4,14 +4,14 @@ Us perso Auteur : Everard Matthew
 
 Cette Us concerne la fonction facturation du site web, elle sera utilisé par chaque
 client ou membre  qui souhaite confirmer une commande et la payer. <br>
-client ou membre  clique sur un bouton confirmer panier, ensuite il est reçoit un mail facture avec son récapitulatif de commande ainsi queles informations nécessaires au paiement <br>
+client ou membre  clique sur un bouton confirmer panier (voir us panier), ensuite il est reçoit un mail facture avec son récapitulatif de commande ainsi queles informations nécessaires au paiement <br>
 Cette facture permet la confirmation de la commande en la payant sous le délai imposé. <br>
  
 
 client ou membre  recevra une facture par mail qui sera envoyer par notre site web en backend.<br>
 Le design la page est simpliste et ressemble à une facturation classique dans le commerce. <br>
 Le code sera en backend dans l'api (/facture). <br>
-le commerçant peut aller sur le site la page admin qui lui affiche l'historique des commandes et leurs statuts quand il se connecte. <br>
+le commerçant peut aller sur le site la page admin(us page admin) qui lui affiche l'historique des commandes et leurs statuts quand il se connecte. <br>
 Le commerçant peut vérifier et changer l'état de la commande. <br>
 La facture sera envoyé par mail grâce à NodeMailer. <br>
 La commande sera validé lors du paiement du client enregistré et de la confirmation du vendeur.
@@ -22,7 +22,7 @@ La commande sera validé lors du paiement du client enregistré et de la confirm
 
 # Critères d'acceptation:
 
-Présence du bouton confirmation de la commande sur la page panier.
+Présence du bouton confirmation de la commande sur la page panier(concerne l'us panier mais nécessaire au fonctionnement de cet us).
 Récupération des données commandes dans la db.
 génération du mail.
 envoi automatique du mail.
@@ -35,10 +35,9 @@ mail comportant les informations de la DB.
 * Le client enregistré à la possibilité de payer sa commande . 
 * Le client enregistré peut confirmer sa commande en la payant par virement bancaire.
 * Le client enregistré reçois sa facture par mail reprenant un récapitulatif de sa commande ainsi que les informations de paiement.
-* L'administrateur (commerçant) peut voir un historique des commande sur la page admin et modifier leurs status
 * L'administrateur (commerçant) sait vérifier que le paiement à bien été effectué en regardant ses comptes bancaires.
-* la génération du mail ainsi que son envoi est fonctionnel dès lors qu'il est reçu avec les bonnes informations par le client.
-* Le mail doit contenir le numero de commande, numero de compte, un récapitulatif de la commande ainsi que le montant.
+* la génération du mail ainsi que son envoi est fonctionnel dès lors qu'il est reçu par le client avec les bonnes informations par le client.
+* Le mail doit contenir le numéro de commande, numéro de compte, un récapitulatif de la commande ainsi que le montant.
 * le mail doit contenir les explications de paiement et comment confirmer la commande.
 
 
