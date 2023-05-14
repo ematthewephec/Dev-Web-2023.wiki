@@ -4,7 +4,7 @@ Us perso Auteur : Everard Matthew
 
 Cette Us concerne la fonction facturation du site web, elle sera utilisé par chaque
 client ou membre  qui souhaite confirmer une commande et la payer. <br>
-client ou membre  clique sur un bouton confirmer panier (voir us panier), ensuite il est reçoit un mail facture avec son récapitulatif de commande ainsi queles informations nécessaires au paiement <br>
+client ou membre  clique sur un bouton confirmer panier [(us 3)](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-03:-En-tant-que-client-ou-membre,-j’aimerais-avoir-accès-à-une-page-«-panier-»-afin-de-voir-les-articles-que-j'ai-choisi-dans-la-page-de-vente.), ensuite il est reçoit un mail facture avec son récapitulatif de commande ainsi queles informations nécessaires au paiement <br>
 Cette facture permet la confirmation de la commande en la payant sous le délai imposé. <br>
  
 
@@ -22,7 +22,7 @@ La commande sera validé lors du paiement du client enregistré et de la confirm
 
 # Critères d'acceptation:
 
-Présence du bouton confirmation de la commande sur la page panier(concerne l'us panier mais nécessaire au fonctionnement de cet us).
+Présence du bouton confirmation de la commande sur la page panier(concerne [(us 3)](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-03:-En-tant-que-client-ou-membre,-j’aimerais-avoir-accès-à-une-page-«-panier-»-afin-de-voir-les-articles-que-j'ai-choisi-dans-la-page-de-vente). mais nécessaire au fonctionnement de cette us).
 Récupération des données commandes dans la db.
 génération du mail.
 envoi automatique du mail.
