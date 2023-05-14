@@ -9,12 +9,8 @@ Un utilisateur arrivant sur le site qu'il soit connecter ou non, doit pouvoir av
 - L'affichage ce fait comme souhaité avec un ou plusieurs articles
 
 ## Validations fonctionnelles spécifiques à la US  
-[Par exemple :  
 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.    
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire :      
-	- Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil     
-	- Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.   ]  
+- Lorsque l'utilisateur clique dans la barre de navigation supérieur sur le lien nommé Articles, il est redirigé sur la bonne page ou il verra tout les articles proposé par le vendeur.
 
 ## Validations génériques  
 
@@ -32,6 +28,7 @@ Dans le site, la page avec les différents articles est directement accessible d
 ## Maquettes  
 
 ![image](https://user-images.githubusercontent.com/71373028/226135032-0ea29ee2-014a-49e3-93ba-106421a01b8f.png)
+/!\ petit changement sur la maquette : il n'y a plus de `read more` mais a la place le prix de l'article
 
 # Dépendances techniques  
 
@@ -41,7 +38,7 @@ Pour commencer à travailler sur cette US il est nécessaire que dans la base de
 
 ## Utilisation de l'API  
 
-Il y a un end point dans l'API qui va rechercher les informations des articles pour les utiliser dans les cartes d'article
+Dans l'API on retrouve une route nommé articles et qui va chercher dans la tables articles de la base de données les information concernant le nom la description et le prix avec la requête suivante : `SELECT ProductID, ProductName, ProductDesc, ProductPrice FROM Products;`
 
 ## Librairies  
 
@@ -57,6 +54,6 @@ L'US ne fait que lire dans la base de données sur la table articles
 - [x] création de la page article qui prendra en compte les carte précédemment créer 
 - [x] création du lien entre les cartes et la page avec les données récupérer par la route backend 
 - [x] création du style de la page et des carte 
-- [ ] testing de l'US
+- [x] testing de l'US
 
 + Estimation du temps de réalisation : 8h
