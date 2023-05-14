@@ -12,8 +12,9 @@ En choisissant d'acheter un nouveau produit ou un abonnement, le client ou le me
 
 - En tant que visiteur du site, je dois cliquer sur l'onglet "login" dans la navigation et entrer mes données d'identification valides dans les champs de saisie. Ensuite, je clique sur le bouton de connexion.
 - Une fois connecté, je dois avoir des articles dans mon panier en visitant d'abord la page de la boutique et en sélectionnant les articles que je veux. J'accède ensuite à la page du panier.
-- Comme je suis maintenant dans le panier, je devrais pouvoir voir les articles que j'ai sélectionnés dans la boutique.
-
+- Comme je suis maintenant dans le panier, je devrais pouvoir voir les articles que j'ai sélectionnés dans la boutique. Les articles dans le panier doivent être montré dans ce format: nom du produit, la quantité, et le subtotal du produit avec deux chiffres decimales.
+- En accedant le panier, si je n'ai rien ajouté dans mon panier depuis la boutique, je dois voir un message qui m'informe que le panier est vide.
+- En accedant le panier, si un article a été ajouté dans le panier, mais il ne correspond pas à la base des données, je ne peux pas le voir dans la liste.
 
 ## Validations génériques  
 
