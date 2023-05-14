@@ -5,7 +5,7 @@
 ### 1. Analyse de la US individuelle
 
 * [lien vers la description de la US](https://github.com/ematthewephec/Dev-Web-2023/wiki/US-03:-En-tant-que-client-ou-membre,-j%E2%80%99aimerais-avoir-acc%C3%A8s-%C3%A0-une-page-%C2%AB-panier-%C2%BB-afin-de-voir-les-articles-que-j'ai-choisi-dans-la-page-de-vente.)
-* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants/Documents%20partages/General/workshops/Description%20d%27une%20User%20Story/D%C3%A9p%C3%B4t%20des%20US%20avant%20la%20fin%20du%20workshop/Workshop-US_Gabrielle-Cruz.xlsx?d=w0dfa9572702d461fb60e15485014980e&csf=1&web=1&e=7FZ9Yb)
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G13/Documents%20partages/L13%20-%20Abonnement%20magazine/Fichier%20de%20suivi/Workshop-US_Gabrielle-Cruz.xlsx?d=w6b93a96030024d18a57fb85da2e89e15&csf=1&web=1&e=G5QBoS)
 
 _[Pour rappel : L'étudiant a individuellement analysé et rédigé une User story intéressante (non triviale) qui nécessite du backend et du frontend (non liée à la gestion de compte/inscription/connexion) et le wiki indique clairement quelle est sa US. ]_
 
