@@ -1,18 +1,21 @@
 # Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+Jest est un framework de test JavaScript maintenu par Meta. Il se distingue par sa simplicité et sa capacité à prendre en charge les grandes applications Web. Utilisé couramment pour tester des projets utilisant des technologies telles que Babel, Node.js et React, ce qui correspond parfaitement à notre cas. En JavaScript, Jest est très populaire car il permet de réaliser différents types de tests tels que les tests unitaires, d'intégration et de bout en bout, offrant ainsi une grande polyvalence.
 
 ## Tests unitaires : Bilan
 
-[A indiquer : 
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
+### Nombre de test 
+xxx
+### Code coverage
+xxx
+### Méthodologie pour le choix des valeurs d'input, 
+Nous avons choisi volontairement des valeurs qui doivent passer et d autre non en fonction de ce qu'on a demander pour vérifier les cas correct et incorrect
+### Tableaux input/output utilisés pour construire les tests 
+xxx
 - si possible la couverture des tests concernés.  
 - Le lien vers le code des tests en question
 - si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
+
 
 ## Tests d'intégration : Bilan 
 
