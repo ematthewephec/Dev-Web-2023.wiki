@@ -110,3 +110,6 @@ References:
 
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
+
+![DB Diagram](https://cdn.discordapp.com/attachments/1074420236931047498/1110933496626692266/image.png)
+
