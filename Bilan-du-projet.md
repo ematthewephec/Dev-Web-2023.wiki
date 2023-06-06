@@ -60,4 +60,6 @@ _[Description des éventuels "éléments défecteux" identifiés, à corriger da
 
 # Bilans individuels
 
-_[Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours, ou bien via un formulaire à venir.]_
+## Roeland Quentin
+
+Personnellement je trouve que lors de ce projet, j'ai eu du mal a suivre le rythme imposer par le cours étant donner que j'avais tout les jours stages que j'avais d'autre projet pour l'école à coté... J'ai malgré tout essayer de faire le maximum pour ce cours mais je me rend bien compte que c'était peut-être pas assez au final. 
