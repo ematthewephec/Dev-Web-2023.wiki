@@ -111,5 +111,16 @@ References:
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
-![DB Diagram](https://cdn.discordapp.com/attachments/1074420236931047498/1110933496626692266/image.png)
+![DB Diagram](https://cdn.discordapp.com/attachments/913185675073970249/1116103516784693408/image.png)
+Nous avons réfléchi et décidé d'implémenter huit entités dans notre base de données.
 
+* `Users` - contient les informations concernant les utilisateurs
+* `Addresses` - contient les informations concernant l'adresse d'un utilisateur
+* `Order` - contient les informations concernant la commande d'un utilisateur et les produits qu'ils ont achetés
+* `Subscriptions` - contient les informations concernant l'abonnement d'un utilisateur, son durée, et ses dates de début et fin
+* `Products` - contient les informations concernant les produits vendus dans le magasin du site web
+* `Sessions` - contient les informations concernant les sessions d'un utilisateur
+* `Baskets` - contient les informations concernant le panier d'un utilisateur
+* `AdminUsers` - contient les informations concernant les administrateurs du site
+
+Le diagramme montre comment les tables de la base de données interagissent les unes avec les autres et comment elles montrent le fonctionnement du site web. L'utilisateur doit créer un compte et ajouter une adresse principale avant de pouvoir utiliser pleinement les fonctionnalités mises en œuvre. Une fois qu'il l'a fait, il peut ajouter les articles exposés dans la boutique à son panier, puis choisir de confirmer les articles en tant que commande. Une fois la commande confirmée, elle sera répertoriée sous son nom et fera l'objet d'un abonnement. Le tableau d'administration sert de liste de comptes pour les administrateurs et les vendeurs du site web, où ils peuvent gérer les commandes ou les utilisateurs.
