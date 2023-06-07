@@ -40,7 +40,10 @@ _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
-## Etudiant 2
+## Gabrielle Cruz
+J'ai travaillé sur la création des tests unitaires pour le composant Basket. J'ai écrit des tests unitaires simples pour : rendre la page et afficher le contenu du panier à partir d'une liste de test, rendre et vérifier la page si un article a été retiré, et vérifier si le panier a été vidé avec succès si je clique sur le bouton spécifique. 
+
+Les tests ont fonctionné lorsque j'ai exécuté la couverture de test sur le dossier frontend. Cependant, ils ont cessé de fonctionner lorsque j'ai essayé de les exécuter en utilisant des projets Jest, car je n'ai pas configuré correctement les environnements, même avec l'aide de tutoriels.
 
 ## Etudiant 3
 
