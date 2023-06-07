@@ -1,50 +1,103 @@
 # Déploiement
 ## Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Nous avons choisi d'utilisé un VPS pour notre hébergement. Celui ci nous offre une total liberté dans la configuration qu'on lui apporte et qui nous assure un maximum de liberté. Sur le VPS on a choisi d'utiliser des container pour pouvoir mettre nos différent services dessus.   
+Pour avoir accès à ce VPS on a un abonnement mensuelle.
 
 ## Technique de déploiement
 
+Comme dit précédemment nous avons utlisé docker pour lacer tout nos service.    
+Voici les configuration de nos différents Dockerfile : 
 
+### Frontend
+Ici dans un premier temps on va build notre frontend pour ensuite copier le dossier créer à l'étape précédente pour le mettre dans nginx.   
+NGINX est un serveur web open-source utilisé pour la diffusion de contenu en ligne. NGINX est reconnu pour sa haute performance, sa fiabilité et sa capacité à gérer efficacement de nombreux utilisateurs simultanément. 
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+```
+FROM node:14 AS builder
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm install
+COPY . .
+RUN npm run build
+
+FROM nginx:latest
+COPY --from=builder /app/build /usr/share/nginx/html
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]
+```
+
+### Backend 
+Ici on crée le container du backend avec le contenu et les dépendances pour qu'il soit complet.   
+
+```
+FROM node:14
+WORKDIR /app
+COPY package*.json ./
+RUN npm install
+COPY . .
+EXPOSE 5000
+ENTRYPOINT ["tail" , "-F" , "/dev/null"]
+```
+
+### DB 
+Pour le container DB, on va importer un fichier qui crée la base de donnée avec son contenu par défaut.  
+
+```
+FROM mysql:latest
+COPY initdb.sql /docker-entrypoint-initdb.d/
+COPY db.sql /docker-entrypoint-initdb.d/
+```
+
+Il est tout naturel que avant de créer les contenu il faut copier le repo github dans le VPS, d'installer les dépendances. Il faut aussi faire attention au paramètre présent dans le code "local" qui n'aura plus les même variable pour récupérer les informations. Dans notre cas ces paramètres son remplacer pour notre projet par les ip et ports des containers.
 
 # Sécurisation 
 ## Analyse de la sécurité
 
 ### Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+- Code 
+  * les différents éléments d'accès doivent rester secret
+  * notre code doit rester non modifier 
+- DB 
+  * les données utilisateur doivent absolument être inaccessible 
+  * les mots de passe doivent être illisible
+  * la disponibilité est importante car le site ce base sur la db   
+- Serveur
+  * il doit être protéger contre les différentes attaque extérieur qui pourrait compromettre son accès.
 
 ### Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
-
-Classez ces menaces en fonction du risque.]
+- Code 
+  - Fuite des information de connexions dans le code 
+  - Modification de notre code sans notre consentement 
+- DB
+  - Attaque par injection SQL
+  - Risque d'accès à la base de donnée si jamais accès au VPS 
+- Serveur  
+  - Attaque pas brute force pour accéder a notre VPS
+  - DDoS ce qui rendrais notre VPS inaccessible et donc plus accès au site
 
 ### Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+- Code
+  - Donnée de connexion dans un fichier .env 
+- DB
+  - Configuration d'utilisateur avec mot de passe fort
+- Server
+  - Identification par user ssh 
+  - fail2ban 
 
-### Suivi de la sécurisation
-
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
 
 ## Validation de la sécurité
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+On n'as pas pu faire un teste de sécurité complet.
 
 ## Cadre légal
 
 ### Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
+Nous avons des contraintes vis à vis des utilisateur de notre application et de leur donnée personnelles. Effectivement nous prenons des informations sur les personnes pour l'identification et la connexion , de plus nous avons aussi besoins de sécuriser les informations lors du payements des produits. 
 
 ### Mise en oeuvre de ces contraintes
 
