@@ -1,6 +1,6 @@
 # Bilan de la web app réalisée
 
-_[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
+Nous n'avons même pas pu terminer le MVP du projet, principalement à cause du chaos de la composition de notre groupe. Tout le monde n'était pas présent pendant la période de développement, et cela n'a pas aidé la dynamique de l'équipe.
 
 # Points forts du projet
 
@@ -29,15 +29,15 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | ...| 
+| Type de tâche | Gabrielle Cruz | Etudiant 2 | ...| 
 |---------------|------------|------------|----|
-| Apprentissage |      25h   | 35 h       |    |
-| Rédaction US  |      15h   | 10 h       |    |
-| Implem US     |      50h   | 20 h       |    |
-| Tâche techn.  |      3h    | 30 h       |    |
-| Wiki          |      10h   | 5h         |    |
+| Apprentissage |      5h   | 35 h       |    |
+| Rédaction US  |      8h   | 10 h       |    |
+| Implem US     |      52,5h   | 20 h       |    |
+| Tâche techn.  |      12h    | 30 h       |    |
+| Wiki          |      8h   | 5h         |    |
 | ...           |      ...   | ...        |    |
-| **Total**     |   **125h** |**130h**    |    |
+| **Total**     |   **85,5h** |**130h**    |    |
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 
@@ -63,3 +63,6 @@ _[Description des éventuels "éléments défecteux" identifiés, à corriger da
 ## Roeland Quentin
 
 Personnellement je trouve que lors de ce projet, j'ai eu du mal a suivre le rythme imposer par le cours étant donner que j'avais tout les jours stages que j'avais d'autre projet pour l'école à coté... J'ai malgré tout essayer de faire le maximum pour ce cours mais je me rend bien compte que c'était peut-être pas assez au final. 
+
+## Gabrielle Cruz
+J'espérais que les choses seraient différentes, voire meilleures cette année. Je voulais avoir l'impression que le travail serait moins lourd pour moi. Cependant, compte tenu de la façon dont les choses se sont déroulées pendant le projet, il s'est avéré que c'était la même chose que l'année dernière. Parfois, je me demande si ce n'est pas simplement de la malchance avec certains de mes camarades de groupe, mais le fait d'avoir à assumer une fois de plus la majeure partie du codage n'est plus soutenable. Je ne suis pas experte en tout, et j'aurais aimé avoir plus de soutien.
