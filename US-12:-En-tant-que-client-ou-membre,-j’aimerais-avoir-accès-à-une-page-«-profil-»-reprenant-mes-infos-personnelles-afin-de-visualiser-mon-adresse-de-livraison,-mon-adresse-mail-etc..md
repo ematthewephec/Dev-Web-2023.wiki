@@ -4,28 +4,23 @@ Us perso Auteur : François Temmerman
  
 Cette User Story concerne un utilisateur de type "client". <br>
 En tant qu'utilisateur j'aimerais avoir accès à une page "Profil".
-Celle ci reprendrait mes informations personnelles liées à mon compte. Je désire y voir mes données telles que, nom, prénom, adresse e-mail, adresse de livraison (rue, ville, code postal) et adresse de facturation.
-En plus de visualiser ses informations, l'utilisateur doit pouvoir via un bouton modification, pouvoir modifier les informations qu'il désire.
+Celle ci reprendrait mes informations personnelles liées à mon compte. Je désire y voir mes données telles que, nom, prénom, adresse e-mail, adresse de livraison (rue, ville, code postal)
 
 
 # Critères d'acceptation:
 
-Page Affichant les informations de l'utisateur.
+Page Affichant les informations de l'utilisateur.
 * Nom
 * Prénom
 * Adresse e-mail
 * Rue
 * Ville
 * Code postal
-* Adresse de facturation (si différente de l'adresse de livraison)
-* un bouton de modification affichant chaque données ci-dessus en input de manière à les rendre modifiable.
-* un bouton valider qui va enregistrer les modifications
 
 
 # Validations fonctionnelles spécifiques à la US
 * les données de l'utilisateur sont fournies par le backend.
 * Les données sont affichées. 
-* Le client peut modifier ses données.
 
 
 # Validation Génériques:
